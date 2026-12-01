@@ -1,0 +1,5 @@
+step,rows,negative_review_rate
+All orders in the ABT,25000,0.14485623260878333
+Review observed (target defined),24797,0.14485623260878333
++ delivered with trustworthy delivery dates,23976,0.12541708375041707
++ review answered after delivery (model rows),22793,0.09213354977405344
