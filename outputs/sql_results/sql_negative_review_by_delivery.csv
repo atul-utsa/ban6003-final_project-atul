@@ -1,0 +1,5 @@
+delivery_outcome,orders_with_review,negative_review_rate
+not delivered,747,0.771
+delivered late,1868,0.544
+"delivered, dates unreliable",74,0.122
+delivered on time,22108,0.09

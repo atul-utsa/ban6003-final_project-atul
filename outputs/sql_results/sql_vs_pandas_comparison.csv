@@ -1,0 +1,11 @@
+column,orders_compared,mismatches
+order_item_count,25000,0
+seller_count,25000,0
+item_price_total,25000,0
+freight_total,25000,0
+payment_record_count,25000,0
+payment_total,25000,0
+payment_installments_max,25000,0
+review_record_count,25000,0
+review_score_mean,25000,0
+negative_review,25000,0
