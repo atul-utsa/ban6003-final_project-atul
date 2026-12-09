@@ -52,7 +52,7 @@ Longer delivery times and orders with several items or sellers are the factors m
 python -m pip install -r requirements.txt
 ```
 
-Open `notebooks/olist_negative_review_risk.ipynb` and choose **Restart & Run All**. You can also open the repository in GitHub Codespaces, where the dependencies install automatically.
+Open `notebooks/olist_negative_review_risk.ipynb` and choose **Restart & Run All**. In GitHub Codespaces, run the `pip install` command above first, because packages are not pre-installed.
 
 No database credentials or `.env` file are needed, because the SQL runs in an in-memory SQLite database. All files in `outputs/` are re-created by the notebook.
 

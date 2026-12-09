@@ -1,9 +1,11 @@
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-nbconvert
-ipykernel
-python-dotenv
-setuptools<81
+# Versions used for the saved notebook run (Python 3.14.3).
+pandas==3.0.5
+numpy==2.5.2
+matplotlib==3.11.1
+seaborn==0.13.2
+scikit-learn==1.9.1
+jinja2==3.1.6
+nbconvert==7.17.1
+ipykernel==7.3.0
+python-dotenv==1.2.3
+setuptools==80.10.2
